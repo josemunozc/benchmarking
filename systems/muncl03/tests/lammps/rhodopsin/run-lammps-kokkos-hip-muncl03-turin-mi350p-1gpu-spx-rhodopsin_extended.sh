@@ -19,7 +19,6 @@ cluster=muncl03
 # gfx950 -- MI350p
 # gfx942 -- MI300X
 # gfx90a -- MI210, MI250
-GPU_NAME=MI350P
 GPU_TARGET=$(rocminfo | awk '/Name:[[:space:]]*gfx/{print $2}' | sort -u | head -1)
 if [[ ${GPU_TARGET} == "gfx942" ]] || [[ ${GPU_TARGET} == "gfx90a" ]] || [[ ${GPU_TARGET} == "gfx950" ]]; then
   echo "GPU_TARGET=$GPU_TARGET"
@@ -138,7 +137,7 @@ for i in $(seq 0 $(( NREP - 1 ))) ; do
     # ---------------------------------------------------------------- figure of merit
     printf "GPU NAME, GPU MODEL,    APP,         BENCH, SIZE (M), tasks, cores, NGPUS, Matom-step/s\n"  | tee -a r${i}/rep.log
     grep "^Performance:" r${i}/rep.log
-    awk -v gpuname=${GPU_NAME} -v gpu=${GPU_TARGET} -v ngpus=${NGPUS} -v tasks=${SLURM_NTASKS} -v cores=${SLURM_CPUS_PER_TASK} -v size=${SIZE} -v bench=${BENCH} \
+    awk -v gpuname=${gpu_model} -v gpu=${GPU_TARGET} -v ngpus=${NGPUS} -v tasks=${SLURM_NTASKS} -v cores=${SLURM_CPUS_PER_TASK} -v size=${SIZE} -v bench=${BENCH} \
     '/^Performance:/ { for (i = 2 ; i <= NF ; i++) if ($i ~ /^Matom-step/) fom = $(i-1) }
     END { printf "%s, %s, lammps, %s, %s, %s, %s, %s, %s\n", gpuname, gpu, bench, size, tasks, cores, ngpus, fom }' r${i}/rep.log | tee -a r${i}/rep.log
 
