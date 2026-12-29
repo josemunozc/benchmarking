@@ -1,0 +1,490 @@
+CMake Deprecation Warning at CMakeLists.txt:11 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- **************************************************************************
+-- Starting configuration of Amber version 24.0.0...
+-- CMake Version: 4.2.1
+-- For how to use this build system, please read this wiki:
+--     http://ambermd.org/pmwiki/pmwiki.php/Main/CMake
+-- For a list of important CMake variables, check here:
+--     http://ambermd.org/pmwiki/pmwiki.php/Main/CMake-Common-Options
+-- **************************************************************************
+CMake Deprecation Warning at cmake/Policies.cmake:2 (cmake_policy):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+Call Stack (most recent call first):
+  cmake/AmberBuildSystemInit.cmake:56 (include)
+  CMakeLists.txt:45 (include)
+
+
+-- Amber source found, building AmberTools and Amber
+-- The C compiler identification is GNU 15.2.0
+-- The CXX compiler identification is GNU 15.2.0
+-- The Fortran compiler identification is GNU 15.2.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/GCCcore/15.2.0/bin/gcc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/GCCcore/15.2.0/bin/g++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting Fortran compiler ABI info
+-- Detecting Fortran compiler ABI info - done
+-- Check for working Fortran compiler: /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/GCCcore/15.2.0/bin/gfortran - skipped
+-- Testing if stdlib.h can be included...
+-- Testing if stdlib.h can be included... yes
+-- HIP: Using hipcc from relative path: /opt/rocm/bin/hipcc
+-- HIP_PLATFORM using hip_HIPCONFIG_EXECUTABLE: amd
+CMake Warning (dev) at /opt/rocm/lib/cmake/hip/hip-config-amd.cmake:54 (message):
+  AMDGPU_TARGETS is deprecated.  Please use GPU_TARGETS instead.
+Call Stack (most recent call first):
+  /opt/rocm/lib/cmake/hip/hip-config.cmake:164 (include)
+  cmake/FindHipCUDA.cmake:901 (find_package)
+  cmake/CudaConfig.cmake:215 (find_package)
+  CMakeLists.txt:129 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- HIP: Using hipcc from relative path: /opt/rocm/bin/hipcc
+-- Found cufft as roc::rocfft
+-- Adding hip::hipfft to cufft
+-- Found cublas as roc::rocblas
+-- Adding roc::hipblas to cublas
+-- Found curand as roc::rocrand
+-- Adding hip::hiprand to curand
+-- Found cusparse as roc::rocsparse
+-- Adding roc::hipsparse to cusparse
+-- Found cusolver as roc::rocsolver
+-- Found hip::hipcub: adding to CUDA_INCLUDE_DIRS
+-- Found roc::rocthrust: adding to CUDA_INCLUDE_DIRS
+CMake Warning (dev) at /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/CMake/4.2.1-GCCcore-15.2.0/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (CUDA) does
+  not match the name of the calling package (HipCUDA).  This can lead to
+  problems in calling code that expects find_package() result variables
+  (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/FindHipCUDA.cmake:1038 (find_package_handle_standard_args)
+  cmake/CudaConfig.cmake:215 (find_package)
+  CMakeLists.txt:129 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found CUDA: /opt/rocm (found version "10.1")
+CMake Warning (dev) at cmake/PythonInterpreterConfig.cmake:120 (find_package):
+  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules
+  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use
+  the cmake_policy command to set the policy and suppress this warning.
+
+Call Stack (most recent call first):
+  CMakeLists.txt:130 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Found PythonInterp: /usr/bin/python (found version "3.9.25")
+-- Python version 3.9 -- OK
+-- Looking for dlopen in dl
+-- Looking for dlopen in dl - found
+-- Found FLEX: /usr/bin/flex (found version "2.6.4")
+-- Found BISON: /usr/bin/bison (found version "3.7.4")
+-- Found X11: /usr/include
+-- Looking for XOpenDisplay in /usr/lib64/libX11.so;/usr/lib64/libXext.so
+-- Looking for XOpenDisplay in /usr/lib64/libX11.so;/usr/lib64/libXext.so - found
+-- Looking for gethostbyname
+-- Looking for gethostbyname - found
+-- Looking for connect
+-- Looking for connect - found
+-- Looking for remove
+-- Looking for remove - found
+-- Looking for shmat
+-- Looking for shmat - found
+-- Looking for IceConnectionNumber in ICE
+-- Looking for IceConnectionNumber in ICE - found
+-- Found Perl: /usr/bin/perl (found version "5.32.1")
+-- Found perl make: /usr/bin/make
+-- Perl modules well be installed to AMBERHOME/lib/perl
+-- Checking whether to use built-in libraries...
+-- Unable to locate MKL_HOME for your system.  To use MKL, set MKL_HOME to point to your MKL installation location.
+CMake Warning (dev) at /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/CMake/4.2.1-GCCcore-15.2.0/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (OpenMP_C)
+  does not match the name of the calling package (OpenMPFixed).  This can
+  lead to problems in calling code that expects find_package() result
+  variables (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/patched-cmake-modules/FindOpenMPFixed.cmake:408 (find_package_handle_standard_args)
+  cmake/hanjianwei/FindMKL.cmake:194 (find_package)
+  cmake/3rdPartyTools.cmake:187 (find_package)
+  CMakeLists.txt:240 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Could NOT find OpenMP_C (missing: OpenMP_pthread_LIBRARY) (found version "4.5")
+CMake Warning (dev) at /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/CMake/4.2.1-GCCcore-15.2.0/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args() (OpenMP_CXX)
+  does not match the name of the calling package (OpenMPFixed).  This can
+  lead to problems in calling code that expects find_package() result
+  variables (e.g., `_FOUND`) to follow a certain pattern.
+Call Stack (most recent call first):
+  cmake/patched-cmake-modules/FindOpenMPFixed.cmake:408 (find_package_handle_standard_args)
+  cmake/hanjianwei/FindMKL.cmake:194 (find_package)
+  cmake/3rdPartyTools.cmake:187 (find_package)
+  CMakeLists.txt:240 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Could NOT find OpenMP_CXX (missing: OpenMP_pthread_LIBRARY) (found version "4.5")
+CMake Warning (dev) at /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/CMake/4.2.1-GCCcore-15.2.0/share/cmake-4.2/Modules/FindPackageHandleStandardArgs.cmake:493 (message):
+  The package name passed to find_package_handle_standard_args()
+  (OpenMP_Fortran) does not match the name of the calling package
+  (OpenMPFixed).  This can lead to problems in calling code that expects
+  find_package() result variables (e.g., `_FOUND`) to follow a certain
+  pattern.
+Call Stack (most recent call first):
+  cmake/patched-cmake-modules/FindOpenMPFixed.cmake:408 (find_package_handle_standard_args)
+  cmake/hanjianwei/FindMKL.cmake:194 (find_package)
+  cmake/3rdPartyTools.cmake:187 (find_package)
+  CMakeLists.txt:240 (include)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Could NOT find OpenMP_Fortran (missing: OpenMP_pthread_LIBRARY) (found version "4.5")
+-- Performing Test SUPPORTS_NO_AS_NEEDED
+-- Performing Test SUPPORTS_NO_AS_NEEDED - Success
+-- Performing Test CMath_LINKS_WITHOUT_M
+-- Performing Test CMath_LINKS_WITHOUT_M - Failed
+-- Performing Test CMath_LINKS_WITH_M
+-- Performing Test CMath_LINKS_WITH_M - Success
+-- Found CMath: /usr/lib64/libm.so
+-- Could NOT find MKL (missing: MKL_INTERFACE_LIBRARY MKL_GFORTRAN_INTERFACE_LIBRARY MKL_GNU_THREADING_LIBRARY MKL_CORE_LIBRARY OpenMP_C_FOUND MKL_WORKS MKL_FORTRAN_WORKS) 
+-- hints given to look for KMMD in DIR: 
+-- found KMMD?:   KMMD_LIB-NOTFOUND
+-- found INCLUDES?: 
+-- Did not find an external KMMD library, should be able to use bundled. If you have a custom version then set the path with -DKMMD_DIR (missing: KMMD_LIB) 
+-- Failed to find NetCDF interface for F77 (NetCDF_INCLUDES_F77 = NetCDF_INCLUDES_F77-NOTFOUND, NetCDF_LIBRARIES_F77 = NetCDF_LIBRARIES_F77-NOTFOUND)
+-- Failed to find NetCDF interface for F90 (NetCDF_INCLUDES_F90 = NetCDF_INCLUDES_F90-NOTFOUND, NetCDF_LIBRARIES_F90 = NetCDF_LIBRARIES_F90-NOTFOUND)
+-- Could NOT find NetCDF (missing: NetCDF_C_WORKS NetCDF_LIBRARIES NetCDF_INCLUDES) 
+-- Looking for Fortran sgemm
+-- Looking for Fortran sgemm - found
+-- A library with BLAS API found.
+-- Looking for Fortran cheev
+-- Looking for Fortran cheev - found
+-- A library with LAPACK API found.
+-- Could NOT find PLUMED (missing: PLUMED_LIBRARY PLUMED_KERNEL_LIBRARY PLUMED_INCLUDES PLUMED_WORKS) (Required is at least version "2.5")
+-- Found ZLIB: /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/zlib/2.3.2-GCCcore-15.2.0/lib/libz.so (found version "1.3.1")
+-- Found BZip2: /home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/bzip2/1.0.8-GCCcore-15.2.0/lib/libbz2.so (found version "1.0.8")
+-- Looking for BZ2_bzCompressInit
+-- Looking for BZ2_bzCompressInit - found
+-- KMMD not added to 3RDPARTY_SUBDIRS :
+--   : 
+-- Cannot find PLUMED.  You will still be able to load it at runtime.  If you want to link it at build time, set PLUMED_ROOT to where you installed it.
+-- Performing Test SUPPORTS_WNO_UNUSED_LOCAL_TYPEDEFS
+-- Performing Test SUPPORTS_WNO_UNUSED_LOCAL_TYPEDEFS - Success
+-- Looking for mkstemp
+-- Looking for mkstemp - found
+-- Building the GTI version of pmemd.cuda
+-- Generating amber source scripts
+-- Configuring subdirs...
+CMake Warning (dev) at AmberTools/src/netcdf-4.6.1/CMakeLists.txt:40 (exec_program):
+  Policy CMP0153 is not set: The exec_program command should not be called.
+  Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  Use execute_process() instead.
+Call Stack (most recent call first):
+  AmberTools/src/netcdf-4.6.1/CMakeLists.txt:42 (getuname)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at AmberTools/src/netcdf-4.6.1/CMakeLists.txt:40 (exec_program):
+  Policy CMP0153 is not set: The exec_program command should not be called.
+  Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  Use execute_process() instead.
+Call Stack (most recent call first):
+  AmberTools/src/netcdf-4.6.1/CMakeLists.txt:43 (getuname)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at AmberTools/src/netcdf-4.6.1/CMakeLists.txt:40 (exec_program):
+  Policy CMP0153 is not set: The exec_program command should not be called.
+  Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  Use execute_process() instead.
+Call Stack (most recent call first):
+  AmberTools/src/netcdf-4.6.1/CMakeLists.txt:44 (getuname)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- Performing Test LIBTOOL_HAS_NO_UNDEFINED
+-- Performing Test LIBTOOL_HAS_NO_UNDEFINED - Success
+-- Performing Test CC_HAS_WCONVERSION
+-- Performing Test CC_HAS_WCONVERSION - Success
+-- Performing Test CC_HAS_SHORTEN_64_32
+-- Performing Test CC_HAS_SHORTEN_64_32 - Failed
+-- Looking for math.h
+-- Looking for math.h - found
+-- Looking for unistd.h
+-- Looking for unistd.h - found
+-- Looking for alloca.h
+-- Looking for alloca.h - found
+-- Looking for malloc.h
+-- Looking for malloc.h - found
+-- Looking for fcntl.h
+-- Looking for fcntl.h - found
+-- Looking for getopt.h
+-- Looking for getopt.h - found
+-- Looking for locale.h
+-- Looking for locale.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stdio.h
+-- Looking for stdio.h - found
+-- Looking for stdlib.h
+-- Looking for stdlib.h - found
+-- Looking for stdarg.h
+-- Looking for stdarg.h - found
+-- Looking for strings.h
+-- Looking for strings.h - found
+-- Looking for signal.h
+-- Looking for signal.h - found
+-- Looking for sys/param.h
+-- Looking for sys/param.h - found
+-- Looking for sys/stat.h
+-- Looking for sys/stat.h - found
+-- Looking for sys/time.h
+-- Looking for sys/time.h - found
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for sys/mman.h
+-- Looking for sys/mman.h - found
+-- Looking for sys/resource.h
+-- Looking for sys/resource.h - found
+-- Looking for inttypes.h
+-- Looking for inttypes.h - found
+-- Looking for pstdint.h
+-- Looking for pstdint.h - found
+-- Looking for endian.h
+-- Looking for endian.h - found
+-- Looking for BaseTsd.h
+-- Looking for BaseTsd.h - not found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Looking for string.h
+-- Looking for string.h - found
+-- Looking for winsock2.h
+-- Looking for winsock2.h - not found
+-- Looking for ftw.h
+-- Looking for ftw.h - found
+-- Looking for libgen.h
+-- Looking for libgen.h - found
+-- Looking for isfinite
+-- Looking for isfinite - found
+-- Looking for isnan
+-- Looking for isnan - found
+-- Looking for isinf
+-- Looking for isinf - found
+-- Looking for st_blksize
+-- Looking for st_blksize - not found
+-- Looking for alloca
+-- Looking for alloca - found
+-- Looking for snprintf
+-- Looking for snprintf - found
+-- Check size of char
+-- Check size of char - done
+-- Check size of double
+-- Check size of double - done
+-- Check size of float
+-- Check size of float - done
+-- Check size of int
+-- Check size of int - done
+-- Check size of uint
+-- Check size of uint - done
+-- Check size of schar
+-- Check size of schar - failed
+-- Check size of long
+-- Check size of long - done
+-- Check size of long long
+-- Check size of long long - done
+-- Check size of unsigned long long
+-- Check size of unsigned long long - done
+-- Check size of off_t
+-- Check size of off_t - done
+-- Check size of off64_t
+-- Check size of off64_t - done
+-- Check size of short
+-- Check size of short - done
+-- Check size of ushort
+-- Check size of ushort - done
+-- Check size of _Bool
+-- Check size of _Bool - done
+-- Check size of size_t
+-- Check size of size_t - done
+-- Check size of ssize_t
+-- Check size of ssize_t - done
+-- Check size of __int64
+-- Check size of __int64 - failed
+-- Check size of int64_t
+-- Check size of int64_t - done
+-- Check size of uint64_t
+-- Check size of uint64_t - done
+-- Check size of unsigned char
+-- Check size of unsigned char - done
+-- Check size of unsigned short int
+-- Check size of unsigned short int - done
+-- Check size of unsigned int
+-- Check size of unsigned int - done
+-- Check size of long long
+-- Check size of long long - done
+-- Check size of unsigned long long
+-- Check size of unsigned long long - done
+-- Looking for fsync
+-- Looking for fsync - found
+-- Looking for strlcat
+-- Looking for strlcat - not found
+-- Looking for strdup
+-- Looking for strdup - found
+-- Looking for strndup
+-- Looking for strndup - found
+-- Looking for strtoll
+-- Looking for strtoll - found
+-- Looking for strtoull
+-- Looking for strtoull - found
+-- Looking for mktemp
+-- Looking for mktemp - found
+-- Looking for random
+-- Looking for random - found
+-- Looking for gettimeofday
+-- Looking for gettimeofday - found
+-- Looking for MPI_Comm_f2c
+-- Looking for MPI_Comm_f2c - not found
+-- Looking for memmove
+-- Looking for memmove - found
+-- Looking for getpagesize
+-- Looking for getpagesize - found
+-- Looking for sysconf
+-- Looking for sysconf - found
+-- Looking for getrlimit
+-- Looking for getrlimit - found
+-- Looking for _filelengthi64
+-- Looking for _filelengthi64 - not found
+-- Looking for mremap
+-- Looking for mremap - found
+-- Found bash: /usr/bin/bash
+CMake Warning (dev) at AmberTools/src/netcdf-fortran-4.4.4/CMakeLists.txt:37 (exec_program):
+  Policy CMP0153 is not set: The exec_program command should not be called.
+  Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  Use execute_process() instead.
+Call Stack (most recent call first):
+  AmberTools/src/netcdf-fortran-4.4.4/CMakeLists.txt:39 (getuname)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at AmberTools/src/netcdf-fortran-4.4.4/CMakeLists.txt:37 (exec_program):
+  Policy CMP0153 is not set: The exec_program command should not be called.
+  Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  Use execute_process() instead.
+Call Stack (most recent call first):
+  AmberTools/src/netcdf-fortran-4.4.4/CMakeLists.txt:40 (getuname)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Warning (dev) at AmberTools/src/netcdf-fortran-4.4.4/CMakeLists.txt:37 (exec_program):
+  Policy CMP0153 is not set: The exec_program command should not be called.
+  Run "cmake --help-policy CMP0153" for policy details.  Use the cmake_policy
+  command to set the policy and suppress this warning.
+
+  Use execute_process() instead.
+Call Stack (most recent call first):
+  AmberTools/src/netcdf-fortran-4.4.4/CMakeLists.txt:41 (getuname)
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+-- netcdf-fortran: Detected TS29113 support in Fortran compiler
+-- Check size of signed char
+-- Check size of signed char - done
+-- Reticulating splines...
+-- KMMD_LIB: kmmd
+If you can't see the following build report, then you need to turn off COLOR_CMAKE_MESSAGES
+-- [1;34m**************************************************************************[0m 
+--                               [4;29mBuild Report[0m 
+--                              [1;4;35mCompiler Flags:[0m 
+-- [1;35mC[0m [1;29mNo-Opt:         [0m [29m-O3 -Wall -Wno-unused-function -Wno-unknown-pragmas -Wno-unused-variable -Wno-unused-but-set-variable -fcommon[0m [1;34m-O0[0m 
+-- [1;35mC[0m [1;29mOptimized:      [0m [29m-O3 -Wall -Wno-unused-function -Wno-unknown-pragmas -Wno-unused-variable -Wno-unused-but-set-variable -fcommon[0m [1;34m-O3 -mtune=native[0m 
+-- 
+-- [32mCXX[0m [1;29mNo-Opt:       [0m [29m-O3 -Wall -Wno-unused-function -Wno-unknown-pragmas -Wno-unused-local-typedefs -Wno-unused-variable -Wno-unused-but-set-variable[0m [1;34m-O0[0m 
+-- [32mCXX[0m [1;29mOptimized:    [0m [29m-O3 -Wall -Wno-unused-function -Wno-unknown-pragmas -Wno-unused-local-typedefs -Wno-unused-variable -Wno-unused-but-set-variable[0m [1;34m-O3 -mtune=native[0m 
+-- 
+-- [1;31mFortran[0m [1;29mNo-Opt:   [0m [29m-O3 -Wall -Wno-tabs -Wno-unused-function -ffree-line-length-none -Wno-unused-dummy-argument -Wno-unused-variable -fallow-argument-mismatch -fno-inline-arg-packing[0m [1;34m-O0[0m 
+-- [1;31mFortran[0m [1;29mOptimized:[0m [29m-O3 -Wall -Wno-tabs -Wno-unused-function -ffree-line-length-none -Wno-unused-dummy-argument -Wno-unused-variable -fallow-argument-mismatch -fno-inline-arg-packing[0m [1;34m-O3 -mtune=native[0m 
+-- 
+--                           [1;4;35m3rd Party Libraries[0m 
+-- ---building bundled: ----------------------------------------------------- 
+-- [32mnetcdf[0m [1;29m- for creating trajectory data files[0m 
+-- [32mnetcdf-fortran[0m [1;29m- for creating trajectory data files from Fortran[0m 
+-- [32mkmmd[0m [1;29m- Machine-learning molecular dynamics[0m 
+-- ---using installed: ------------------------------------------------------ 
+-- [33mblas[0m [1;29m- for fundamental linear algebra calculations[0m 
+-- [33mlapack[0m [1;29m- for fundamental linear algebra calculations[0m 
+-- [33mzlib[0m [1;29m- for various compression and decompression tasks[0m 
+-- [33mlibbz2[0m [1;29m- for various compression and decompression tasks[0m 
+-- [33mlibm[0m [1;29m- for fundamental math routines if they are not contained in the C library[0m 
+-- ---disabled: ------------------------------------------------ 
+-- [1;31mplumed[0m [1;29m- tools for enchanced sampling, free energies, and trajectory analysis[0m 
+-- [1;31mmkl[0m [1;29m- for BLAS/LAPACK/FFTW on Intel hardware[0m 
+-- [1;31mlibtorch[0m [1;29m- tools for enchanced sampling, free energies, and trajectory analysis[0m 
+
+--                                [1;4;35mFeatures:[0m 
+-- MPI:                               [1;31mOFF[0m 
+-- MVAPICH2-GDR for GPU-GPU comm.:    [1;31mOFF[0m 
+-- OpenMP:                            [1;31mOFF[0m 
+-- CUDA:                              [32mON[0m 
+-- NCCL:                              [1;31mOFF[0m 
+-- Build Shared Libraries:            [32mON[0m 
+-- Build GUI Interfaces:              [1;31mOFF[0m 
+-- Build Python Programs:             [1;31mOFF[0m 
+--  -Python Interpreter:              [1;34m/usr/bin/python[0m [33m(version 3.9)[0m 
+-- Build Perl Programs:               [32mON[0m 
+-- Build configuration:               [1;34mRelease[0m 
+-- Target Processor:                  [33mx86_64[0m 
+-- Build Documentation:               [32mON[0m 
+-- Sander Variants:                   [1;34mnormal LES API LES-API[0m 
+-- Install location:                  [1;34m/home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/[0m 
+-- Installation of Tests:             [1;31mOFF[0m 
+
+--                               [1;4;35mCompilers:[0m 
+-- [36m        C:[0m [33mGNU 15.2.0[0m [1;31m(/home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/GCCcore/15.2.0/bin/gcc)[0m 
+-- [36m      CXX:[0m [33mGNU 15.2.0[0m [1;31m(/home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/GCCcore/15.2.0/bin/g++)[0m 
+-- [36m  Fortran:[0m [33mGNU 15.2.0[0m [1;31m(/home/application/cardiff_arcca/easybuild/x86_64/amd/turin/software/GCCcore/15.2.0/bin/gfortran)[0m 
+
+--                              [1;4;35mBuilding Tools:[0m 
+-- emil etc gpu_utils kmmd lib pmemd 
+
+--                            [1;4;35mNOT Building Tools:[0m 
+-- [1;34m**************************************************************************[0m 
+-- Environment resource files are provided to set the proper environment
+-- variables to use AMBER and AmberTools. This is required to run any Python
+-- programs (like MMPBSA.py, ParmEd, MCPB.py, and pytraj)
+-- 
+-- If you use a Bourne shell (e.g., bash, sh, zsh, etc.), source the
+-- /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/amber.sh file in your shell. Consider adding the line
+--   test -f /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/amber.sh && source /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/amber.sh
+-- to your startup file (e.g., ~/.bashrc)
+-- 
+-- If you use a C shell (e.g., csh, tcsh), source the
+-- /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/amber.csh file in your shell. Consider adding the line
+--   test -f /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/amber.csh && source /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/amber.csh
+-- to your startup file (e.g., ~/.cshrc)
+-- 
+-- Amber will be installed to /home/application/cardiff_arcca/bin/amber-hip-muncl01-turin-mi350p/
+-- Configuring done (15.4s)
+-- Generating done (0.2s)
+-- Build files have been written to: /tmp/munozcriollojj/amber/pmemd26_src/build
